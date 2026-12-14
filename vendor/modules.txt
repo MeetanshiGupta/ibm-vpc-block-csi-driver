@@ -10,16 +10,16 @@ github.com/IBM-Cloud/ibm-cloud-cli-sdk/common/rest/helpers
 # github.com/IBM/go-sdk-core/v5 v5.25.4
 ## explicit; go 1.26.0
 github.com/IBM/go-sdk-core/v5/core
-# github.com/IBM/ibm-csi-common v1.1.28-0.20261210145025-1e1b27e245e7
-## explicit; go 1.26.11
+# github.com/IBM/ibm-csi-common v1.1.28
+## explicit; go 1.26.12
 github.com/IBM/ibm-csi-common/pkg/messages
 github.com/IBM/ibm-csi-common/pkg/metadata
 github.com/IBM/ibm-csi-common/pkg/metadata/fake
 github.com/IBM/ibm-csi-common/pkg/metrics
 github.com/IBM/ibm-csi-common/pkg/mountmanager
 github.com/IBM/ibm-csi-common/pkg/utils
-# github.com/IBM/ibmcloud-volume-interface v1.2.26-0.20261210143743-3bb3e521d937
-## explicit; go 1.26.11
+# github.com/IBM/ibmcloud-volume-interface v1.2.26
+## explicit; go 1.26.12
 github.com/IBM/ibmcloud-volume-interface/config
 github.com/IBM/ibmcloud-volume-interface/lib/metrics
 github.com/IBM/ibmcloud-volume-interface/lib/provider
@@ -29,8 +29,8 @@ github.com/IBM/ibmcloud-volume-interface/lib/utils/reasoncode
 github.com/IBM/ibmcloud-volume-interface/provider/auth
 github.com/IBM/ibmcloud-volume-interface/provider/iam
 github.com/IBM/ibmcloud-volume-interface/provider/local
-# github.com/IBM/ibmcloud-volume-vpc v1.1.28-0.20261210150134-22bf17c9f1f3
-## explicit; go 1.26.11
+# github.com/IBM/ibmcloud-volume-vpc v1.1.28
+## explicit; go 1.26.12
 github.com/IBM/ibmcloud-volume-vpc/block/provider
 github.com/IBM/ibmcloud-volume-vpc/block/utils
 github.com/IBM/ibmcloud-volume-vpc/block/vpcconfig
@@ -47,11 +47,11 @@ github.com/IBM/ibmcloud-volume-vpc/common/vpcclient/vpcvolume
 github.com/IBM/ibmcloud-volume-vpc/iks/provider
 github.com/IBM/ibmcloud-volume-vpc/pkg/ibmcloudprovider
 github.com/IBM/ibmcloud-volume-vpc/pkg/watcher
-# github.com/IBM/secret-common-lib v1.1.19-0.20261210141546-fb7e3ab978e1
+# github.com/IBM/secret-common-lib v1.1.19
 ## explicit; go 1.26.0
 github.com/IBM/secret-common-lib/pkg/secret_provider
 github.com/IBM/secret-common-lib/pkg/utils
-# github.com/IBM/secret-utils-lib v1.1.19-0.20261210103021-5cfa1806b912
+# github.com/IBM/secret-utils-lib v1.1.19
 ## explicit; go 1.26.0
 github.com/IBM/secret-utils-lib/pkg/authenticator
 github.com/IBM/secret-utils-lib/pkg/config
@@ -316,10 +316,10 @@ go.yaml.in/yaml/v2
 # go.yaml.in/yaml/v3 v3.0.5
 ## explicit; go 1.16
 go.yaml.in/yaml/v3
-# golang.org/x/crypto v0.59.0
+# golang.org/x/crypto v0.60.0
 ## explicit; go 1.26.0
 golang.org/x/crypto/sha3
-# golang.org/x/net v0.63.0
+# golang.org/x/net v0.64.0
 ## explicit; go 1.26.0
 golang.org/x/net/context
 golang.org/x/net/html

@@ -1,12 +1,12 @@
 module github.com/kubernetes-sigs/ibm-vpc-block-csi-driver
 
-go 1.26.11
+go 1.26.12
 
 require (
-	github.com/IBM/ibm-csi-common v1.1.28-0.20261210145025-1e1b27e245e7
-	github.com/IBM/ibmcloud-volume-interface v1.2.26-0.20261210143743-3bb3e521d937
-	github.com/IBM/ibmcloud-volume-vpc v1.1.28-0.20261210150134-22bf17c9f1f3
-	github.com/IBM/secret-utils-lib v1.1.19-0.20261210103021-5cfa1806b912
+	github.com/IBM/ibm-csi-common v1.1.28
+	github.com/IBM/ibmcloud-volume-interface v1.2.26
+	github.com/IBM/ibmcloud-volume-vpc v1.1.28
+	github.com/IBM/secret-utils-lib v1.1.19
 	github.com/container-storage-interface/spec v1.12.0
 	github.com/golang/glog v1.2.5
 	github.com/google/uuid v1.6.0
@@ -27,7 +27,7 @@ require (
 	github.com/BurntSushi/toml v1.0.0 // indirect
 	github.com/IBM-Cloud/ibm-cloud-cli-sdk v1.10.5 // indirect
 	github.com/IBM/go-sdk-core/v5 v5.25.4 // indirect
-	github.com/IBM/secret-common-lib v1.1.19-0.20261210141546-fb7e3ab978e1 // indirect
+	github.com/IBM/secret-common-lib v1.1.19 // indirect
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/blang/semver/v4 v4.0.0 // indirect
 	github.com/cespare/xxhash/v2 v2.3.0 // indirect
@@ -77,8 +77,8 @@ require (
 	go.uber.org/multierr v1.11.0 // indirect
 	go.yaml.in/yaml/v2 v2.4.4 // indirect
 	go.yaml.in/yaml/v3 v3.0.5 // indirect
-	golang.org/x/crypto v0.59.0 // indirect
-	golang.org/x/net v0.63.0 // indirect
+	golang.org/x/crypto v0.60.0 // indirect
+	golang.org/x/net v0.64.0 // indirect
 	golang.org/x/oauth2 v0.37.0 // indirect
 	golang.org/x/term v0.48.0 // indirect
 	golang.org/x/text v0.44.0 // indirect
